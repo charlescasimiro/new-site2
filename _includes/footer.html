@@ -1,0 +1,14 @@
+<!-- Rodapé: editar AQUI vale para todas as páginas -->
+<footer class="site-footer">
+  <p>&copy; Charles Casimiro Cavalcante &middot; Last updated {{ site.time | date: "%B %Y" }}</p>
+</footer>
+<script>
+  // Destaca no menu a seção da página atual (definida por "section:" no topo de cada arquivo)
+  (function () {
+    var s = document.body.getAttribute('data-section');
+    var links = document.querySelectorAll('.site-nav a');
+    for (var i = 0; i < links.length; i++) {
+      if (links[i].getAttribute('data-section') === s) links[i].className = 'active';
+    }
+  })();
+</script>

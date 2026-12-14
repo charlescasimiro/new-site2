@@ -1,0 +1,10 @@
+# Configuração do Jekyll (usado automaticamente pelo GitHub Pages)
+title: Charles Casimiro Cavalcante
+description: Homepage of Charles Casimiro Cavalcante, Full Professor at the Department of Teleinformatics Engineering, Federal University of Ceará (UFC), Brazil.
+url: "https://charlescasimiro.github.io"
+lang: en
+
+# Arquivos que não devem ser publicados
+exclude:
+  - LEIAME.md
+  - preview.py
