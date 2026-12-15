@@ -28,7 +28,7 @@ a:hover { color: #183464; }
 /* ---------- Duas colunas: perfil + conteúdo ---------- */
 .layout { max-width: 1440px; margin: 2rem auto 0; padding: 0 1.5rem; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 3rem; }
 .author { position: sticky; top: 5rem; align-self: start; font-size: .8rem; }
-.author-avatar { width: 200px; height: 300px; object-fit: cover; object-position: top; border-radius: 6px; border: 1px solid var(--rule-dark); display: block; }
+.author-avatar { width: 200px; height: 380px; object-fit: cover; object-position: top; border-radius: 6px; border: 1px solid var(--rule-dark); display: block; }
 .author-name { font-size: 1rem; margin: .8rem 0 .1rem; color: var(--text); }
 .author-bio { margin: 0 0 .9rem; color: var(--muted); }
 .author-links { list-style: none; padding: 0; margin: 0; }
@@ -90,3 +90,31 @@ iframe { max-width: 100%; border: 0; }
 /* A ilustração das disciplinas fica ao lado dos subtítulos */
 h2 { clear: none; }
 .illus + h2, .illus ~ h2 { clear: none; }
+
+/* ---------- Botão de tema ---------- */
+.theme-toggle { margin-left: auto; background: none; border: 0; cursor: pointer;
+                color: var(--text); font-size: 1rem; padding: .3rem; }
+.icon-sun { display: none; }
+html[data-theme="dark"] .icon-sun { display: inline; }
+html[data-theme="dark"] .icon-moon { display: none; }
+
+/* ---------- Modo escuro ---------- */
+html[data-theme="dark"] {
+  --accent: #8ab4f8;
+  --text: #d6d9dc;
+  --muted: #9aa4ad;
+  --rule: #2a2f35;
+  --rule-dark: #3a4048;
+  color-scheme: dark;
+}
+html[data-theme="dark"] body,
+html[data-theme="dark"] .masthead { background: #16191d; }
+html[data-theme="dark"] .toc,
+html[data-theme="dark"] .site-footer,
+html[data-theme="dark"] .card { background: #1e2227; }
+html[data-theme="dark"] a:hover { color: #b3cdfa; }
+
+/* As figuras têm fundo branco: viram "cartões" claros no modo escuro */
+html[data-theme="dark"] .illus img,
+html[data-theme="dark"] .card img,
+html[data-theme="dark"] .figure-wide { background: #fff; border-radius: 4px; padding: 4px; }
