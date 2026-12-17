@@ -118,3 +118,12 @@ html[data-theme="dark"] a:hover { color: #b3cdfa; }
 html[data-theme="dark"] .illus img,
 html[data-theme="dark"] .card img,
 html[data-theme="dark"] .figure-wide { background: #fff; border-radius: 4px; padding: 4px; }
+
+/* Logo da universidade na barra lateral */
+.author-logo { display: block; margin-top: 1.4rem; }
+.author-logo img { width: 70px; opacity: .85; }
+.author-logo:hover img { opacity: 1; }
+
+@media (max-width: 860px) {
+  .author-logo { display: none; }   /* no celular a barra fica compacta */
+}
