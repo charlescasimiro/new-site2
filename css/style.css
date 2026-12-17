@@ -121,7 +121,7 @@ html[data-theme="dark"] .figure-wide { background: #fff; border-radius: 4px; pad
 
 /* Logo da universidade na barra lateral */
 .author-logo { display: block; margin-top: 1.4rem; }
-.author-logo img { width: 70px; opacity: .85; }
+.author-logo img { width: 200px; opacity: .85; }
 .author-logo:hover img { opacity: 1; }
 
 @media (max-width: 860px) {
